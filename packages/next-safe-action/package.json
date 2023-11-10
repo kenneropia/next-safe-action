@@ -1,72 +1,72 @@
 {
-	"name": "next-safe-action",
-	"version": "0.0.0-development",
-	"private": false,
-	"description": "Type safe and validated Server Actions in your Next.js (App Router) project.",
-	"main": "./dist/index.mjs",
-	"module": "./dist/index.mjs",
-	"types": "./dist/index.d.mts",
-	"files": [
-		"dist"
-	],
-	"exports": {
-		".": "./dist/index.mjs",
-		"./hook": "./dist/hook.mjs"
-	},
-	"typesVersions": {
-		"*": {
-			".": [
-				"./dist/index.d.mts"
-			],
-			"hook": [
-				"./dist/hook.d.mts"
-			]
-		}
-	},
-	"scripts": {
-		"lint": "tsc && eslint --ext ts .",
-		"build": "tsup",
-		"deploy": "semantic-release"
-	},
-	"keywords": [
-		"next",
-		"nextjs",
-		"react",
-		"rsc",
-		"react server components",
-		"mutation",
-		"action",
-		"actions",
-		"react actions",
-		"next actions",
-		"server actions"
-	],
-	"author": "Edoardo Ranghieri",
-	"license": "MIT",
-	"engines": {
-		"node": ">=16"
-	},
-	"devDependencies": {
-		"@types/node": "^20.8.9",
-		"@types/react": "^18.2.33",
-		"@typescript-eslint/eslint-plugin": "^6.9.0",
-		"@typescript-eslint/parser": "^6.9.0",
-		"eslint": "^8.52.0",
-		"eslint-config-prettier": "^9.0.0",
-		"next": "14.0.0",
-		"prettier": "^3.0.3",
-		"react": "18.2.0",
-		"tsup": "^7.2.0",
-		"typescript": "^5.2.2",
-		"zod": ">=3.22.4"
-	},
-	"peerDependencies": {
-		"next": ">= 14.0.0",
-		"react": ">= 18.2.0",
-		"zod": ">= 3.0.0"
-	},
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/TheEdoRan/next-safe-action.git"
-	}
+  "name": "next-safe-action",
+  "version": "0.0.0-development",
+  "private": false,
+  "description": "Type safe and validated Server Actions in your Next.js (App Router) project.",
+  "main": "./dist/index.mjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./hook": "./dist/hook.mjs"
+  },
+  "typesVersions": {
+    "*": {
+      ".": [
+        "./dist/index.d.mts"
+      ],
+      "hook": [
+        "./dist/hook.d.mts"
+      ]
+    }
+  },
+  "scripts": {
+    "lint": "tsc && eslint --ext ts .",
+    "build": "node init && tsup",
+    "deploy": "semantic-release"
+  },
+  "keywords": [
+    "next",
+    "nextjs",
+    "react",
+    "rsc",
+    "react server components",
+    "mutation",
+    "action",
+    "actions",
+    "react actions",
+    "next actions",
+    "server actions"
+  ],
+  "author": "Edoardo Ranghieri",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.9",
+    "@types/react": "^18.2.33",
+    "@typescript-eslint/eslint-plugin": "^6.9.0",
+    "@typescript-eslint/parser": "^6.9.0",
+    "eslint": "^8.52.0",
+    "eslint-config-prettier": "^9.0.0",
+    "next": "14.0.0",
+    "prettier": "^3.0.3",
+    "react": "18.2.0",
+    "tsup": "^7.2.0",
+    "typescript": "^5.2.2",
+    "zod": ">=3.22.4"
+  },
+  "peerDependencies": {
+    "next": ">= 14.0.0",
+    "react": ">= 18.2.0",
+    "zod": ">= 3.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TheEdoRan/next-safe-action.git"
+  }
 }
